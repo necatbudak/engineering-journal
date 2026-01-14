@@ -14,3 +14,4 @@ def encode(payload: bytes) -> str:
 
 if __name__ == "__main__":
     print(encode(bytes.fromhex("00" + "11" * 20)))
+# Reviewed 2026-01-14
