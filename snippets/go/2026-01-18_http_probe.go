@@ -16,3 +16,4 @@ func main() {
 	defer resp.Body.Close()
 	fmt.Println(resp.StatusCode)
 }
+// Reviewed 2026-01-18
