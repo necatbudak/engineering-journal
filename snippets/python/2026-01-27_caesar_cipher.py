@@ -21,3 +21,4 @@ if __name__ == "__main__":
     encoded = shift(sample, 18)
     print(encoded)
     print(shift(encoded, -18))
+# Reviewed 2026-01-27
