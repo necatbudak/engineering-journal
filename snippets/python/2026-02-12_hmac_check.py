@@ -17,3 +17,4 @@ if __name__ == "__main__":
     message = b"session revoked"
     mac = sign(key, message)
     print(mac, verify(key, message, mac))
+# Reviewed 2026-02-12
