@@ -15,3 +15,4 @@ int main(void) {
     printf("%016llx\n", (unsigned long long)fnv1a(sample, sizeof(sample) - 1));
     return 0;
 }
+/* Reviewed 2026-02-17 */
