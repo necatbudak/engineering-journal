@@ -14,3 +14,4 @@ def sha256_file(path, chunk_size=1 << 20):
 if __name__ == "__main__":
     target = sys.argv[1] if len(sys.argv) > 1 else "README.md"
     print(target, sha256_file(target))
+# Reviewed 2026-03-02
