@@ -14,3 +14,4 @@ def entropy(data: bytes) -> float:
 if __name__ == "__main__":
     sample = b"the quick brown fox jumps over the lazy dog" * 4
     print(round(entropy(sample), 4))
+# Reviewed 2026-03-11
