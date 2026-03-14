@@ -7,3 +7,4 @@ function debounce(fn, wait = 250) {
 }
 
 module.exports = { debounce };
+// Reviewed 2026-03-14
