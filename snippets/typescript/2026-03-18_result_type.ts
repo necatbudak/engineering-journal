@@ -9,3 +9,4 @@ export function attempt<T>(fn: () => T): Result<T, string> {
     return { ok: false, error: (error as Error).message };
   }
 }
+// Reviewed 2026-03-18
