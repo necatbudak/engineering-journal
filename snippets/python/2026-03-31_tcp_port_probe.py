@@ -14,3 +14,4 @@ def open_ports(host, ports, timeout=0.5):
 
 if __name__ == "__main__":
     print(open_ports("127.0.0.1", [22, 80, 443]))
+# Reviewed 2026-03-31
