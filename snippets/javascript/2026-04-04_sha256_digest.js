@@ -12,3 +12,4 @@ function sha256File(path) {
 }
 
 module.exports = { sha256File };
+// Reviewed 2026-04-04
