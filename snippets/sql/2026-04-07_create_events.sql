@@ -15,3 +15,4 @@ WHERE occurred_at > now() - interval '1 day'
 GROUP BY client_ip
 ORDER BY hits DESC
 LIMIT 20;
+-- Reviewed 2026-04-07
