@@ -11,3 +11,4 @@ fn main() {
     let sample = b"session revoked";
     println!("{:016x}", fnv1a(sample));
 }
+// Reviewed 2026-04-20
