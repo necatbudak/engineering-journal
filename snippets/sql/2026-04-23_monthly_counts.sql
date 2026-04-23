@@ -7,3 +7,4 @@ WHERE occurred_at >= timestamptz '2026-01-01'
 GROUP BY month
 ORDER BY month
 LIMIT 10;
+-- Reviewed 2026-04-23
