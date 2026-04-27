@@ -9,3 +9,4 @@ contract EventRegistry {
         emit Recorded(msg.sender, digest, note);
     }
 }
+// Reviewed 2026-04-27
