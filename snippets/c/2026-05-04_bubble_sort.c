@@ -19,3 +19,4 @@ int main(void) {
     putchar('\n');
     return 0;
 }
+/* Reviewed 2026-05-04 */
