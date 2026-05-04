@@ -9,3 +9,4 @@ WITH ordered AS (
 SELECT session_id, occurred_at
 FROM ordered
 WHERE previous_at IS NULL OR occurred_at - previous_at > interval '30 minutes';
+-- Reviewed 2026-05-04
