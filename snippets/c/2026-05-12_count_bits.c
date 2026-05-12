@@ -13,3 +13,4 @@ int main(void) {
     printf("%u\n", popcount(143u));
     return 0;
 }
+/* Reviewed 2026-05-12 */
