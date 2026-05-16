@@ -5,3 +5,4 @@ src="${1:?usage: backup.sh DIR}"
 stamp="$(date -u +%Y%m%dT%H%M%SZ)"
 tar -czf "backup-$stamp.tar.gz" "$src"
 ls -lh "backup-$stamp.tar.gz"
+# Reviewed 2026-05-16
